@@ -12,7 +12,7 @@ use serde::{Deserialize, Serialize};
 /// Binary name: keychain service (`piekstra.alp`), config dir, env prefix.
 pub const BIN: &str = "alp";
 /// Repo, for `info` and `self-update`.
-pub const REPO: &str = "piekstra/alpaca-cli";
+pub const REPO: &str = "money-toolbelt/alpaca-cli";
 
 /// The official Trading API hosts (docs.alpaca.markets, verified 2026-08-27 —
 /// see docs/api.md).

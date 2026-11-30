@@ -11,11 +11,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/piekstra/alpaca-cli"
+    "url": "https://github.com/money-toolbelt/alpaca-cli"
   },
-  "homepage": "https://github.com/piekstra/alpaca-cli",
-  "documentation": "https://github.com/piekstra/alpaca-cli#use-with-claude",
-  "support": "https://github.com/piekstra/alpaca-cli/issues",
+  "homepage": "https://github.com/money-toolbelt/alpaca-cli",
+  "documentation": "https://github.com/money-toolbelt/alpaca-cli#use-with-claude",
+  "support": "https://github.com/money-toolbelt/alpaca-cli/issues",
   "license": "AGPL-3.0-only",
   "keywords": ["alpaca", "brokerage", "stocks", "finance", "read-only"],
   "server": {

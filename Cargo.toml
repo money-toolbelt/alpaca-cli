@@ -6,8 +6,8 @@ edition = "2021"
 # uuid 1.29.0, which pk-cli-mcp pulls in through rmcp 3.8, needs 1.89.
 rust-version = "1.89"
 license = "AGPL-3.0-only"
-repository = "https://github.com/piekstra/alpaca-cli"
-homepage = "https://github.com/piekstra/alpaca-cli"
+repository = "https://github.com/money-toolbelt/alpaca-cli"
+homepage = "https://github.com/money-toolbelt/alpaca-cli"
 authors = ["piekstra"]
 publish = false
 
