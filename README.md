@@ -17,7 +17,7 @@ claim changes in the same commit.
 ## Install
 
 ```console
-$ git clone https://github.com/piekstra/alpaca-cli && cd alpaca-cli
+$ git clone https://github.com/money-toolbelt/alpaca-cli && cd alpaca-cli
 $ make install     # cargo install + macOS dev-signing (keeps keychain grants stable)
 ```
 
@@ -114,7 +114,7 @@ $ claude mcp add alpaca -- alp mcp
 ```
 
 **Claude Desktop.** Download `alp-<version>.mcpb` from the
-[latest release](https://github.com/piekstra/alpaca-cli/releases/latest)
+[latest release](https://github.com/money-toolbelt/alpaca-cli/releases/latest)
 and open it. Claude Desktop asks for the key ID, the secret key and the
 environment (`live` or `paper`), keeps the keys in its own secure store,
 and passes them to the bundled binary as `ALP_API_KEY_ID`,

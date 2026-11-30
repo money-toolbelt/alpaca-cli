@@ -108,7 +108,7 @@ mod tests {
         let info = CliInfo::new(
             BIN,
             "0.1.0",
-            "https://github.com/piekstra/alpaca-cli",
+            "https://github.com/money-toolbelt/alpaca-cli",
             AuthInfo {
                 required: true,
                 method: "api-key".into(),
